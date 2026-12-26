@@ -1,0 +1,7 @@
+# Never commit firmware: it belongs to Olympus / OM Digital Solutions
+*.BIN
+*.bin
+dev/work/
+__pycache__/
+*.exe
+/epl1mod
