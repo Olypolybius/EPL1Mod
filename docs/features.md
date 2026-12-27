@@ -14,7 +14,7 @@ Set the camera's language to English to see the new names.
 
 ## Film looks
 
-**Where:** mode dial on **ART**. Choose a look with the up and down arrows and press OK. MENU opens the list again.
+**Where:** mode dial on **ART**. Scroll through the list and press OK to choose a look.
 
 | No. | Look | Replaces | Character |
 |---|---|---|---|
