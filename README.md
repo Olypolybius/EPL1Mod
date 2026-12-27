@@ -9,24 +9,49 @@ Modified firmware for the **Olympus PEN E-PL1**, with an installer for Windows. 
 
 ![The ten film looks as the camera's ART pages show them](docs/film-looks.jpg)
 
-## What it adds
-
-- **Ten film looks** on the ART dial: Koda 64, Portra 400, Tri-X 400, Superia, Velvia, Cine 800, Ektachrome, Gold 200, Provia 100 and Portra 800. They replace the art filters.
-- **Focus peaking** in manual focus, in red, yellow or white.
-- **Film grain** for the film looks: off, low, standard or high.
-- **More button functions:** peaking, ISO, white balance and metering for the Fn and record buttons.
-- **Stabilizer off** (version 3.8), for cameras with broken stabilizer gears: no grinding at start and no flashing red icon.
-
-[All features and where to find them](docs/features.md)
-
-## Which version
+## Tested on
 
 | Version | Stabilizer | For | Tested |
 |---|---|---|---|
-| **3.8** | Off | Cameras with a **broken** stabilizer | On one E-PL1 |
+| **3.8** | Off | Cameras with a **broken** stabilizer | Installed and used on **two different E-PL1 bodies**, both with a broken stabilizer (IBIS) |
 | **4.8** | On | Cameras with a **working** stabilizer | **Not on a camera yet.** It differs from 3.8 in two bytes: the stabilizer switch and the version number. |
 
 The camera shows the number under MENU > Setup > FIRMWARE. The original firmware is 1.3.
+
+## What changed, and where to find it
+
+The new settings are in the **Custom Menu** (the gears icon). The camera hides this menu at first: switch it on with **MENU > Setup > MENU DISPLAY**.
+
+| New | Where | Choices |
+|---|---|---|
+| **Ten film looks** instead of the art filters | Mode dial on **ART** | Koda 64, Portra 400, Tri-X 400, Superia, Velvia, Cine 800, Ektachrome, Gold 200, Provia 100, Portra 800 |
+| **Film grain** | Custom Menu **G**, last row: **FILM GRAIN** | Off, Low (30 %), Standard (60 %), High (100 %) |
+| **Focus peaking** | Custom Menu **A**, last row: **PEAKING** | Off, Red, Yellow, White |
+| **Fn button** | Custom Menu **B**, **Fn FUNCTION** | New: Peaking on/off, ISO, WB, Metering |
+| **Record button** (red dot) | Custom Menu **B**, **record button FUNCTION** | New: Peaking on/off, ISO, WB, Metering |
+| **Stabilizer off** (3.8 only) | Nothing to set | No grinding noise at start, no flashing red IS icon |
+
+Peaking and film grain are **off** until you switch them on. All settings stay when you switch the camera off.
+
+### Film looks
+
+The mode dial position **ART** now shows ten film looks instead of six art filters, each with its own page and new pictures. The original art filters are gone while this firmware is installed. The looks work for photos, and for movies started with the record button while the dial is on ART.
+
+### Film grain
+
+Adds grain to photos taken with a film look. It has no effect in P, A, S or M. Live view does not show the grain, only the photo does.
+
+### Focus peaking
+
+Draws colored marks on the edges that are in focus, to help with manual lenses. It works with **manual focus (MF)** only. The marks are never in the photo.
+
+### Buttons
+
+- **Peaking:** press to switch the marks off, press again to bring them back in the last color.
+- **ISO, WB, Metering:** press to open the setting on the live view, change it with the arrow buttons.
+- The camera's own functions are still in the list. Both buttons cannot have the same function.
+
+[Every setting step by step, and the limits](docs/features.md)
 
 ## Install
 

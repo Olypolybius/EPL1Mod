@@ -13,7 +13,7 @@
 
 1. In the camera, open MENU > Setup > FIRMWARE and write down the BODY version.
 2. Start `EPL1Mod.exe` and follow the page it opens. Choose:
-   - **3.8** if the stabilizer is broken (grinding noise at start, flashing red IS icon).
+   - **3.8** if the stabilizer is broken (grinding noise at start, flashing red IS icon). Tested on two E-PL1 bodies.
    - **4.8** if the stabilizer works. This version has not run on a camera yet.
 3. When the page says that the card is ready, eject the card in Windows.
 
