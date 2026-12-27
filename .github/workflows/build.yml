@@ -27,5 +27,5 @@ jobs:
         with: { go-version-file: go.mod }
       - run: GOOS=windows GOARCH=amd64 CGO_ENABLED=0 go build -trimpath -ldflags "-s -w -H=windowsgui -X main.version=${GITHUB_REF_NAME#v}" -o EPL1Mod.exe .
       - run: sha256sum EPL1Mod.exe | tee EPL1Mod.exe.sha256
-      - run: gh release create "$GITHUB_REF_NAME" EPL1Mod.exe EPL1Mod.exe.sha256 --draft --title "EPL1Mod ${GITHUB_REF_NAME#v}" --notes "Read the install guide first. Any firmware update can permanently break the camera."
+      - run: gh release create "$GITHUB_REF_NAME" EPL1Mod.exe EPL1Mod.exe.sha256 --title "EPL1Mod ${GITHUB_REF_NAME#v}" --notes "Read the install guide first. Any firmware update can permanently break the camera."
         env: { GH_TOKEN: "${{ github.token }}" }
